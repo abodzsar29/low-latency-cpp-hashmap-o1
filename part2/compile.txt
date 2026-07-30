@@ -1,0 +1,3 @@
+Compile with:
+
+g++ -std=c++17 -O2 -Wall -Wextra -pedantic main.cpp agg_trade_parser.cpp agg_trade_printer.cpp -lcurl -lssl -lcrypto -lpthread -o part2_runner
